@@ -95,6 +95,4 @@ Verified algebraically using SymPy (see notebook).
 
 ## Citation
 
-If referencing the original paper:
-
-> M. Carney and B. Varcoe, "Universal Statistical Simulator," arXiv:2202.01735v1 [quant-ph], Feb. 2022.
+> M. Carney and B. Varcoe, "Universal Statistical Simulator," [arXiv:2202.01735v1](https://arxiv.org/abs/2202.01735) [quant-ph], Feb. 2022.
